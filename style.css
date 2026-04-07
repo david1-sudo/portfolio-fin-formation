@@ -1,0 +1,97 @@
+*{
+    margin:0px;
+    padding:0px;
+
+}
+body{
+    background-color: rgb(10, 10, 10);
+    color:white;
+}
+header{
+   
+   min-height: 10vh;
+   display: flex;
+   justify-content:center ;
+   align-items: center;
+}
+.entete{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80vw;
+}
+nav ul{
+    display:flex;
+}
+nav li{
+    list-style: none;
+    padding:10px;
+}
+nav a{
+    color:white;
+    text-decoration: none;
+}
+.block{
+    
+}
+.barre{
+    background-color :white;
+    width: 30px;
+    margin: 5px;
+    height:2px;
+}
+/*fin entete*/
+main{
+    display: flex;
+    justify-content: center;
+    /*align-items: center;*/
+    height: 80vh;
+}
+section{
+    width: 80vw;
+}
+#accueil{
+    display: flex;
+    gap:50px;
+
+}
+.intro{
+    width:50%;
+    border: 2px solid red;
+    height: 100%;
+    display:flex;
+    flex-direction: column;
+}
+.one{
+    border: 2px solid red;
+    flex:4;
+    display: flex;
+    flex-direction: column;
+    align-items:;
+    justify-content:center;
+    padding: 20px;
+    
+}
+.two{
+    flex:1;
+}
+.texte{
+    font-size: 3em;
+    font-family:cursive;
+    padding-bottom: 15px;
+}
+
+.image{
+    /*border: 2px solid red;*/
+    width:50%;
+    height: 100%;
+    background-image:url("mio.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: -60px;
+    height: 100%;
+    /*border-radius: 50px;*/
+}
+footer{
+    height: 10vh;
+}
