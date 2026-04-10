@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>contact</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
      <header>
@@ -29,13 +30,13 @@
             <div class="contacter">
             <h2 class="titre">Contactez moi</h2>
             <p>Avez vous une idée de projet ou voulez vous juste échanger ?</p>
-           <form action="traitement.php" method="post">
+           <form action="traitement.php" method="post" id="form">
             <label for="nom">NOM COMPLET</label><br>
-            <input type="text" name="nom" id="nom" required class="input1"><br>
+            <input type="text" name="nom" id="nom" required class="input input1"><br>
             <label for="email">ADRESSE EMAIL</label><br>
-            <input type="email" name="email" id="email" required class="input"><br>
+            <input type="email" name="email" id="email" required class="input input2"><br>
             <label for="commentaire">MESSAGE</label><br>
-            <textarea name="commentaire" id="commentaire" class="input"></textarea> <br>
+            <textarea name="commentaire" id="commentaire" class="input input3"></textarea> <br>
             <button class="envoyer" type="submit">ENVOYER</button>
          </form>
          </div>
